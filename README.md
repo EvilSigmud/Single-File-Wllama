@@ -4,3 +4,6 @@ I would reccommend downloading cookies-required if you can access cookies.
 Open it.
 Upload a GGUF.
 Thats it.
+
+UPDATE v2:
+No errors now!
